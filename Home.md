@@ -42,9 +42,11 @@ Lade zunächst das komplette Add-In-Paket als Release-Archiv von GitHub herunter
 
 ## FAQ
 **Frage:** Der Dialog zum Verwalten der AddIns bzw. Scripte sieht bei mir anders aus?
+
 **Antwort:** Das neue Dialog-Fenster zum Verwalten der AddIns und Scripte muss zuerst in den Voreinstellugnen freigeschaltet werden. Dazu das Profil (Bild ganz rechts oben) öffnen / Voreinstellungen / Vorschaufunktionen / Allgemein / "Neues Dialogfeld Scripte und Zusatzmodule" aktivieren.
 
 **Frage:** Die Installation klappt bei mir nicht. Ich bekomme das AddIn nicht zum laufen. An was kann das liegen?
+
 **Antwort:** Zuerst einmal die folgenden Punkte abklären:
 - Zip-Archiv wirklich in einen temporären Ordner entpackt?
 - nur das Verzeichnis "KreisAnordnungsTool" (in dem Verzeichnis muss die Datei "KreisAnordnungsTool.manifest" enthalten sein) in das das Standard-Add-Ins-Verzeichnis meist in C:\Users\\AppData\Roaming\Autodesk\Fusion 360\API\AddIns oder bei Mac in ~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns kopieren. --> Erklärung: bei manchen Entpackern wird beim Entpacken nochmal ein übergeordnetes Verzeichnis mit dem geleichen Namen (also "KreisAnordnungsTool/KreisAnordnungsTool/KreisAnordnungsTool.manifest" erstellt). Liegt der Fall vor, ist die Datei "KreisAnordnungsTool.manifest" ein Verzeichnis zu weit unten in der Struktur und Fusion findet die Manifest-Datei nicht. Dann lässt sich das AddIn nicht installieren.
